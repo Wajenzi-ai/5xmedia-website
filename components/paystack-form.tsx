@@ -49,7 +49,7 @@ export function PaystackForm() {
   const router = useRouter();
   const publicKey =
     process.env.NEXT_PUBLIC_PAYSTACK_PUBLIC_KEY || defaultPaystackPublicKey;
-  const currency = process.env.NEXT_PUBLIC_PAYSTACK_CURRENCY || "GBP";
+  const currency = process.env.NEXT_PUBLIC_PAYSTACK_CURRENCY || "USD";
   const amountNumber = useMemo(() => Number(values.amount || 0), [values.amount]);
 
   function update(field: keyof PaymentState, value: string) {
